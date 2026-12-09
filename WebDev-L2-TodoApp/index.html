@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Daylist — To-do</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body><main class="app"><header><div><p class="eyebrow">MAKE ROOM FOR WHAT MATTERS</p><h1>Daylist<span>.</span></h1><p class="sub">A little progress, every day.</p></div><div class="date" id="today"></div></header>
+<form id="task-form" class="composer"><input id="task-input" maxlength="120" placeholder="What needs to get done?" autocomplete="off" aria-label="New task"><button type="submit">Add task <span>＋</span></button></form>
+<div class="progress"><div><span id="progress-label">Your progress</span><strong id="progress-count">0%</strong></div><div class="track"><div id="progress-bar"></div></div></div>
+<div class="lists"><section><div class="list-heading"><h2>Pending tasks</h2><span id="pending-count">0 pending</span></div><ul id="pending-list" class="task-list"></ul></section>
+<section><div class="list-heading"><h2>Completed</h2><span id="completed-count">0 completed</span></div><ul id="completed-list" class="task-list"></ul></section></div>
+<footer>Small steps add up. Keep going ✦</footer></main></body></html>
