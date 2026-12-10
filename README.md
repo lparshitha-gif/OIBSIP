@@ -1,11 +1,19 @@
-# OASIS INFOBYTE — Web Development & Designing — Level 2
+# Arshitha L P — Personal Portfolio
 
-This repository contains four Level 2 projects:
-1. Calculator
-2. Ada Lovelace Tribute Page
-3. Daylist To-Do Web App
-4. Northstar Login Authentication Demo
+A compact, responsive personal portfolio built with HTML5, CSS3 and vanilla JavaScript.
 
-Each project is self-contained in its own folder and includes a README with run instructions. Open each `index.html` (or `register.html` for authentication) in a browser. For the authentication demo, use localhost/HTTPS for Web Crypto support.
+## Run locally
+1. Extract the ZIP.
+2. Open this folder in VS Code.
+3. Open `index.html` in a browser, or use the VS Code Live Server extension.
 
-These are educational portfolio projects. The authentication task explicitly documents the limitations of browser-only authentication.
+## Before publishing
+- Replace GitHub placeholder links with your actual profile/repositories.
+- Verify the email and LinkedIn URL.
+- Add a professional profile photo if you wish; the current hero uses a typographic monogram.
+- Confirm all résumé details are current.
+
+## Files
+- `index.html` — content and sections
+- `style.css` — sky-blue/white theme, compact layout and responsive styling
+- `script.js` — mobile navigation and footer year
